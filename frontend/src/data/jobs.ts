@@ -370,4 +370,34 @@ export const jobs: Job[] = [
   startdatum: "",
   referenz_link: "https://dontapply.club/jobs/175654-frontend-developer-new-opportunity"
 },
+
+  {
+  id: 10,
+  bild: "",
+  titel: "Senior Software Engineer (Java)",
+  zeitraum: "",
+  arbeitsmodell: "Hybrid",
+  anstellungsart: "Festanstellung",
+  job_volume: "Vollzeit",
+  beschreibung: {
+    aufgaben: `
+      - Du entwickelst und optimierst moderne Softwarelösungen auf Basis von Java.
+      - Du übernimmst Verantwortung für die technische Umsetzung anspruchsvoller
+      - Backend-Projekte und bringst deine Erfahrung in Architektur, Entwicklung und Engineering ein. 
+      - Zudem arbeitest du an innovativen Lösungen und setzt moderne KI-gestützte Entwicklungsansätze ein.
+    `,
+    anforderungen: `
+      - Du verfügst über fundierte Erfahrung in der Softwareentwicklung mit Java und im Backend Engineering. Du bringst ein ausgeprägtes Verständnis für Softwarearchitektur, Clean Code und moderne Entwicklungsprozesse mit.
+      - Du arbeitest gerne im Team, kommunizierst klar und hast Interesse anneuen Technologien sowie KI-gestütztem und agentischem Coding.
+    `,
+    benefits: `
+      - Dich erwartet ein modernes Arbeitsumfeld mit flexiblen Arbeitsmöglichkeiten in Zürich, Mägenwil und im Homeoffice. 
+      - Du arbeitest mit einem engagierten Team an anspruchsvollen technischen Herausforderungen und erhältst Möglichkeiten zur fachlichen und persönlichen Weiterentwicklung.
+    `
+  },
+  ort: "Zürich / Mägenwil, Schweiz",
+  gehalt: "Nicht angegeben",
+  startdatum: "Nicht angegeben",
+  referenz_link: "URL_DER_STELLENANZEIGE"
+},
 ]
